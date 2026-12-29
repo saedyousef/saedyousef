@@ -1,8 +1,8 @@
-<p align="center">
+<!-- <p align="center">
   <a href="https://saedyousef.com">
     <img src="./assets/website-preview.png" width="900" alt="Preview of Personal profile" />
   </a>
-</p>
+</p> -->
 
 [![github](https://raw.githubusercontent.com/saedyousef/StandWithPalestine/main/badges/flat/StandWithPalestine.svg)](https://github.com/saedyousef/StandWithPalestine)
 [![Ceasefire Now](https://badge.techforpalestine.org/default)](https://techforpalestine.org/learn-more)
